@@ -27,7 +27,7 @@ $packageReadmeFile.InnerText = "NUGET_README.md"
 # Include the NUGET_README.md in the csproj
 $itemGroup = $csproj.Project.ItemGroup
 $none = $csproj.CreateElement("None")
-$none.SetAttribute("Include", "..\NUGET_README.md")
+$none.SetAttribute("Include", "..\..\NUGET_README.md")
 $pack = $csproj.CreateElement("Pack")
 $pack.InnerText = "True"
 $none.AppendChild($pack)
