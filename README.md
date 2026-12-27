@@ -4,12 +4,12 @@
 
 A .NET library to generate Mermaid diagrams code.
 
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/FoggyBalrog/MermaidDotNet/main-workflow.yml)
+![GitHub Actions Workflow Status](https://github.com/FoggyBalrog/MermaidDotNet/actions/workflows/main-workflow.yml/badge.svg?branch=main)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=FoggyBalrog_MermaidDotNet&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=FoggyBalrog_MermaidDotNet)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=FoggyBalrog_MermaidDotNet&metric=coverage)](https://sonarcloud.io/summary/new_code?id=FoggyBalrog_MermaidDotNet)
 
 [![GitHub License](https://img.shields.io/github/license/FoggyBalrog/MermaidDotNet?)](https://github.com/FoggyBalrog/MermaidDotNet/blob/main/LICENSE)
-[![NuGet Version](https://img.shields.io/nuget/v/FoggyBalrog.MermaidDotNet?logo=nuget&color=blue)](https://www.nuget.org/packages/FoggyBalrog.MermaidDotNet)
+[![NuGet Version](https://badgen.net/nuget/v/FoggyBalrog.MermaidDotNet)](https://www.nuget.org/packages/FoggyBalrog.MermaidDotNet)
 
 > [!WARNING]  
 > Still under development. Not ready for production.
