@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout code
@@ -65,5 +65,9 @@ jobs:
           dotnet build FoggyBalrog.MermaidDotNet.slnx --no-restore --no-incremental
 
           dotnet-coverage collect "dotnet test FoggyBalrog.MermaidDotNet.slnx --no-build --logger trx" -f xml -o coverage.xml
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if (-not (Select-String -Path coverage.xml -Pattern '<source_file\s' -Quiet)) {
+            throw "dotnet-coverage collected no source files. Check profiler initialization."
+          }
 
           dotnet sonarscanner end /d:sonar.token="$env:SONAR_TOKEN"
